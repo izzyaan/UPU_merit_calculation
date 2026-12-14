@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "895183100082",
+    "project_id": "merit-calculation-uitm",
+    "storage_bucket": "merit-calculation-uitm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895183100082:android:624aabe8a6aaed61a011ab",
+        "android_client_info": {
+          "package_name": "com.example.merit_calculation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDttN6fhCf4To4bkH6euHCiQsvZ5g0kO-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
